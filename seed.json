@@ -1,0 +1,18 @@
+{
+  "agents": [
+    { "id": "A1", "name": "Anika", "skills": ["api", "ui"], "capacityPoints": 4 },
+    { "id": "A2", "name": "Dev", "skills": ["api", "data"], "capacityPoints": 5 },
+    { "id": "A3", "name": "Mira", "skills": ["ui", "data"], "capacityPoints": 3 }
+  ],
+  "requests": [
+    { "id": "R101", "title": "Production API timeout", "priority": 1, "createdAt": "2026-11-10T09:00:00Z", "skill": "api", "effortPoints": 3 },
+    { "id": "R102", "title": "Dashboard layout broken", "priority": 2, "createdAt": "2026-11-10T09:10:00Z", "skill": "ui", "effortPoints": 2 },
+    { "id": "R103", "title": "Daily export failing", "priority": 1, "createdAt": "2026-11-10T09:20:00Z", "skill": "data", "effortPoints": 2 },
+    { "id": "R104", "title": "Add API filter", "priority": 3, "createdAt": "2026-11-10T09:30:00Z", "skill": "api", "effortPoints": 1 },
+    { "id": "R105", "title": "Security review request", "priority": 1, "createdAt": "2026-11-10T09:40:00Z", "skill": "security", "effortPoints": 1 },
+    { "id": "R106", "title": "API retry handling", "priority": 2, "createdAt": "2026-11-10T09:50:00Z", "skill": "api", "effortPoints": 3 },
+    { "id": "R107", "title": "Mobile navigation issue", "priority": 2, "createdAt": "2026-11-10T10:00:00Z", "skill": "ui", "effortPoints": 2 },
+    { "id": "R108", "title": "Data cleanup", "priority": 2, "createdAt": "2026-11-10T10:10:00Z", "skill": "data", "effortPoints": 3 },
+    { "id": "R109", "title": "Export field mapping", "priority": 3, "createdAt": "2026-11-10T10:20:00Z", "skill": "data", "effortPoints": 1 }
+  ]
+}
